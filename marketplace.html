@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>服务市场 · 纱线汇</title>
+  <meta name="description" content="浏览纱线、面料、辅料的外包服务商，按品类、产业带筛选并比价。" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">纱</span>
+        <span class="brand-name">纱线汇 <small>YarnHub</small></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">首页</a>
+        <a href="marketplace.html" class="active">服务市场</a>
+        <a href="demand.html">发布需求</a>
+        <a href="join.html">服务商入驻</a>
+        <a href="about.html">关于我们</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="菜单">☰</button>
+    </div>
+  </header>
+
+  <section class="page-head">
+    <div class="container">
+      <h1>服务市场</h1>
+      <p>汇聚纺纱、织造、染整、印花、辅料供应等优质服务商，按需筛选、在线比价。</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="market-layout">
+      <aside class="filters">
+        <div class="filter-group">
+          <h4>服务品类</h4>
+          <div id="catFilters"></div>
+        </div>
+        <div class="filter-group">
+          <h4>产业带</h4>
+          <div id="regionFilters"></div>
+        </div>
+        <button class="btn btn-ghost btn-block" id="clearFilters">清除筛选</button>
+      </aside>
+
+      <main class="market-main">
+        <div class="market-toolbar">
+          <div class="search-box">
+            <input id="searchInput" type="search" placeholder="搜索服务、工厂或工艺，如「精梳棉」「拉链」" />
+          </div>
+          <select id="sortSelect" class="field" style="width:auto;padding:11px 13px;border:1px solid var(--line);border-radius:10px;">
+            <option value="default">默认排序</option>
+            <option value="rating">按评分</option>
+            <option value="orders">按成交量</option>
+          </select>
+        </div>
+        <p class="result-count" id="resultCount"></p>
+        <div class="listings" id="listings"></div>
+      </main>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><span class="brand-mark">纱</span><span class="brand-name">纱线汇 <small>YarnHub</small></span></a>
+        <p class="muted">纱线及面辅料外包市场服务平台</p>
+      </div>
+      <div><h4>平台</h4><a href="marketplace.html">服务市场</a><a href="demand.html">发布需求</a><a href="join.html">服务商入驻</a></div>
+      <div><h4>关于</h4><a href="about.html">关于我们</a><a href="about.html#contact">联系我们</a></div>
+      <div><h4>联系</h4><p class="muted">合作邮箱：hello@yarnhub.example<br />服务热线：400-000-0000</p></div>
+    </div>
+    <div class="footer-bottom"><div class="container">© 2026 纱线汇 YarnHub · 仅供演示用途</div></div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

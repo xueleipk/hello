@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>发布需求 · 纱线汇</title>
+  <meta name="description" content="免费发布纱线、面料、辅料的外包加工需求，平台智能匹配优质工厂并提供报价。" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="brand-mark">纱</span><span class="brand-name">纱线汇 <small>YarnHub</small></span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">首页</a>
+        <a href="marketplace.html">服务市场</a>
+        <a href="demand.html" class="active">发布需求</a>
+        <a href="join.html">服务商入驻</a>
+        <a href="about.html">关于我们</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="菜单">☰</button>
+    </div>
+  </header>
+
+  <section class="page-head">
+    <div class="container">
+      <h1>发布外包需求</h1>
+      <p>填写一次需求，平台为你智能匹配多家工厂，2 小时内开始收到报价，全程免费。</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="form-wrap">
+      <form class="form-card" data-demo-form>
+        <div class="alert hidden">✅ 需求已提交！我们将在 2 小时内为你匹配工厂并通过电话/邮件通知（此为演示，不会真实发送）。</div>
+
+        <div class="field">
+          <label>需求标题 <span class="req">*</span></label>
+          <input type="text" required placeholder="如：32S 精梳棉纱代纺 月需 50 吨" />
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label>服务品类 <span class="req">*</span></label>
+            <select data-fill="categories" required></select>
+          </div>
+          <div class="field">
+            <label>意向产业带</label>
+            <select>
+              <option value="">不限</option>
+              <option>江浙沪</option><option>广东</option><option>山东</option>
+              <option>福建</option><option>江西</option><option>河北</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label>数量 / 规模 <span class="req">*</span></label>
+            <input type="text" required placeholder="如：50 吨 / 10 万米 / 5 万条" />
+          </div>
+          <div class="field">
+            <label>期望交期</label>
+            <input type="text" placeholder="如：30 天内 / 长期合作" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label>规格与工艺要求 <span class="req">*</span></label>
+          <textarea required placeholder="请描述支数/克重/成分/颜色/认证（如 OEKO-TEX、GRS）等具体要求"></textarea>
+          <p class="hint">描述越清晰，匹配越精准，报价越快。</p>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label>联系人 <span class="req">*</span></label>
+            <input type="text" required placeholder="您的称呼" />
+          </div>
+          <div class="field">
+            <label>联系电话 / 微信 <span class="req">*</span></label>
+            <input type="text" required placeholder="便于工厂与您对接" />
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">免费提交需求</button>
+        <p class="form-note">提交即表示同意《服务条款》。平台承诺信息仅用于撮合对接。</p>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand" href="index.html"><span class="brand-mark">纱</span><span class="brand-name">纱线汇 <small>YarnHub</small></span></a><p class="muted">纱线及面辅料外包市场服务平台</p></div>
+      <div><h4>平台</h4><a href="marketplace.html">服务市场</a><a href="demand.html">发布需求</a><a href="join.html">服务商入驻</a></div>
+      <div><h4>关于</h4><a href="about.html">关于我们</a><a href="about.html#contact">联系我们</a></div>
+      <div><h4>联系</h4><p class="muted">合作邮箱：hello@yarnhub.example<br />服务热线：400-000-0000</p></div>
+    </div>
+    <div class="footer-bottom"><div class="container">© 2026 纱线汇 YarnHub · 仅供演示用途</div></div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
